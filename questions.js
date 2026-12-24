@@ -1,4 +1,4 @@
-// Banque de questions — « Le jeu-questionnaire des Fêtes des Desbiens »
+// Banque de questions — « En route pour fêter Noël » (Desbiens)
 // q : question · a : bonne réponse · c : choix (absent = question ouverte) · t : thème
 window.QUESTIONS = [
   // ——— Noël ———

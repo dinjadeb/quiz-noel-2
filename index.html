@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Le jeu-questionnaire des Fêtes des Desbiens</title>
-<meta name="claude:search" content="Le jeu-questionnaire des Fêtes des Desbiens. Jeu-questionnaire de Noël en famille pour 1 à 8 joueurs, joué sur un seul téléphone. On entre les noms, on lit des questions de culture générale et de Noël à choix multiples ou à réponse libre, une roue choisit qui commence, un bonus Quitte ou double apparaît à mi-parcours, chacun répond à son tour, puis une question pour tous à choix multiples donne les points à chaque joueur qui a la bonne réponse (1, 3 ou 5 points selon la difficulté). Look givré et épuré, vert sapin, rouge et bleu glacé, avec une illustration d'une famille en VUS noir arrivant à une maison de ville décorée, au bord d'un chemin enneigé. Genre quiz, trivia, jeu de société des Fêtes.">
+<title>En route pour fêter Noël</title>
+<meta name="claude:search" content="En route pour fêter Noël : le jeu-questionnaire des Fêtes des Desbiens. Jeu-questionnaire de Noël en famille pour 1 à 8 joueurs, joué sur un seul téléphone. On entre les noms, on lit des questions de culture générale et de Noël à choix multiples ou à réponse libre, une roue choisit qui commence, un bonus Quitte ou double apparaît à mi-parcours, chacun répond à son tour, puis une question pour tous à choix multiples donne les points à chaque joueur qui a la bonne réponse (1, 3 ou 5 points selon la difficulté). Look givré et épuré, vert sapin, rouge et bleu glacé, avec une illustration d'une famille en VUS noir arrivant à une maison de ville décorée, au bord d'un chemin enneigé. Genre quiz, trivia, jeu de société des Fêtes.">
 <meta name="description" content="Le jeu-questionnaire des Fêtes à jouer en famille sur un seul téléphone.">
 <meta name="theme-color" content="#08201b">
-<meta property="og:title" content="Le jeu-questionnaire des Fêtes des Desbiens">
-<meta property="og:description" content="Le quiz de Noël à jouer en famille sur un seul téléphone.">
+<meta property="og:title" content="En route pour fêter Noël">
+<meta property="og:description" content="Le jeu-questionnaire des Fêtes des Desbiens.">
 <meta property="og:url" content="https://dinjadeb.github.io/quiz-noel-2/">
 <meta property="og:image" content="https://dinjadeb.github.io/quiz-noel-2/hero.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308201b'/%3E%3Cpath d='M32 10l14 22h-8l10 16H16l10-16h-8z' fill='%23d7f0f7'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%23e2324a'/%3E%3C/svg%3E">
@@ -252,7 +252,7 @@ dialog p{color:var(--mute);margin:0 0 6px}
   <div class="hero">
     <div class="homesnd"><div class="snd"><button type="button" class="tMusic" aria-pressed="true" aria-label="Musique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button><button type="button" class="tSfx" aria-pressed="true" aria-label="Effets sonores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path class="on" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg></button></div></div>
     <img src="hero.jpg" alt="Une famille en VUS noir arrive à un bloc de maisons de ville décoré pour Noël, au bord d’un chemin enneigé">
-    <h1 id="t-home"><small>Le jeu-questionnaire des Fêtes</small> des Desbiens</h1>
+    <h1 id="t-home"><small>Le jeu-questionnaire des Fêtes des Desbiens</small>En route pour fêter Noël</h1>
   </div>
 
   <form id="setup" class="card glass" novalidate>
@@ -721,7 +721,7 @@ const url = location.protocol.startsWith('http') && location.hostname.endsWith('
 $('url').textContent = url.replace(/^https:\/\//, '');
 $('copy').addEventListener('click', async () => {
   try {
-    if (navigator.share) { await navigator.share({ title: 'Le jeu-questionnaire des Fêtes des Desbiens', text: 'Viens jouer au quiz des Fêtes!', url }); return; }
+    if (navigator.share) { await navigator.share({ title: 'En route pour fêter Noël', text: 'Viens jouer au quiz des Fêtes!', url }); return; }
     await navigator.clipboard.writeText(url); $('copy').textContent = 'Lien copié!';
   } catch (e) { $('copy').textContent = 'Lien affiché ci-dessus'; }
   setTimeout(() => $('copy').textContent = navigator.share ? 'Partager le lien' : 'Copier le lien', 2200);
