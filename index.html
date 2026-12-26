@@ -7,6 +7,12 @@
 <meta name="claude:search" content="En route pour fêter Noël : le jeu-questionnaire des Fêtes des Desbiens. Jeu-questionnaire de Noël en famille pour 1 à 8 joueurs, joué sur un seul téléphone. On entre les noms, on lit des questions de culture générale et de Noël à choix multiples ou à réponse libre, une roue choisit qui commence, un bonus Quitte ou double apparaît à mi-parcours, chacun répond à son tour, puis une question pour tous à choix multiples donne les points à chaque joueur qui a la bonne réponse (1, 3 ou 5 points selon la difficulté). Look givré et épuré, vert sapin, rouge et bleu glacé, avec une illustration d'une famille en VUS noir arrivant à une maison de ville décorée, au bord d'un chemin enneigé. Genre quiz, trivia, jeu de société des Fêtes.">
 <meta name="description" content="Le jeu-questionnaire des Fêtes à jouer en famille sur un seul téléphone.">
 <meta name="theme-color" content="#08201b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quiz Desbiens">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta property="og:title" content="En route pour fêter Noël">
 <meta property="og:description" content="Le jeu-questionnaire des Fêtes des Desbiens.">
 <meta property="og:url" content="https://dinjadeb.github.io/quiz-noel-2/">
@@ -892,6 +898,7 @@ if (S.screen === 'game' && S.cur && Q[S.cur.i] && N()) { show('game'); drawRoad(
 else if (S.screen === 'end' && S.players.length) { S.screen = 'game'; finish(); }
 else show('home');
 addEventListener('pointerdown', () => { if (S.screen !== 'home') A.unlock(); }, { once: true });
+if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
 </script>
 </body>
